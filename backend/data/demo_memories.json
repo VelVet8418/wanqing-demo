@@ -1,0 +1,47 @@
+[
+  {
+    "content": "女儿小红在北京工作，是一名小学老师",
+    "metadata": {
+      "source_type": "老人主动添加",
+      "confidence": 1.0,
+      "sensitivity": "普通",
+      "confirmed_by_user": true
+    }
+  },
+  {
+    "content": "喜欢在小区花园散步，特别是傍晚的时候",
+    "metadata": {
+      "source_type": "对话提取",
+      "confidence": 0.9,
+      "sensitivity": "普通",
+      "confirmed_by_user": true
+    }
+  },
+  {
+    "content": "最爱吃红烧肉，但医生说要少吃油腻的",
+    "metadata": {
+      "source_type": "对话提取",
+      "confidence": 0.85,
+      "sensitivity": "普通",
+      "confirmed_by_user": true
+    }
+  },
+  {
+    "content": "上周和邻居张阿姨一起去了莲花山公园，拍了好多照片",
+    "metadata": {
+      "source_type": "对话提取",
+      "confidence": 0.9,
+      "sensitivity": "普通",
+      "confirmed_by_user": true
+    }
+  },
+  {
+    "content": "小红上次来看望是三周前，带了新鲜的荔枝",
+    "metadata": {
+      "source_type": "对话提取",
+      "confidence": 0.8,
+      "sensitivity": "普通",
+      "confirmed_by_user": true
+    }
+  }
+]
