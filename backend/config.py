@@ -6,6 +6,9 @@ import json
 
 
 class Settings(BaseSettings):
+    # 服务端口（支持 Railway 等平台注入环境变量）
+    PORT: int = 8000
+
     # SiliconFlow / LLM
     SILICONFLOW_API_KEY: str = ""
     SILICONFLOW_BASE_URL: str = "https://api.siliconflow.cn/v1"
