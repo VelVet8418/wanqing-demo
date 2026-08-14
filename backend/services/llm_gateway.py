@@ -11,7 +11,7 @@ logger = logging.getLogger(__name__)
 class LLMGateway:
     """
     模型网关 —— 统一管理所有 LLM 调用
-    使用 SiliconFlow + DeepSeek-V3.2
+    使用 SiliconFlow + DeepSeek-V3
     """
 
     def __init__(self):

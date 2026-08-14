@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     # SiliconFlow / LLM
     SILICONFLOW_API_KEY: str = ""
     SILICONFLOW_BASE_URL: str = "https://api.siliconflow.cn/v1"
-    LLM_MODEL: str = "deepseek-ai/DeepSeek-V3.2"
+    LLM_MODEL: str = "deepseek-ai/DeepSeek-V3"
 
     # 存储
     CHROMA_PERSIST_DIR: str = "./data/chroma_db"
