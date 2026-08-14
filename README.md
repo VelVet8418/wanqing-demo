@@ -19,6 +19,7 @@
 wanqing-demo/
 ├── .gitignore              # Git 忽略配置（已严格保护 .env 与敏感数据）
 ├── README.md               # 项目使用说明
+├── 晚晴PRD.pdf             # 产品需求文档 (PRD)
 ├── backend/                # Python FastAPI 后端
 │   ├── .env.example        # 环境变量模板（无敏感信息）
 │   ├── .env                # 真实环境变量（已本地忽略，绝不上云）
